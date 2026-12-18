@@ -2,7 +2,7 @@ name: Bond Monitor
 
 on:
   schedule:
-    # 每 15 分钟运行一次（UTC 时间）。GitHub Actions 免费额度：公开仓库不限，私有仓库每月 2000 分钟
+    # 每 15 分钟运行一次（已激活定时）
     - cron: "*/15 * * * *"
   workflow_dispatch:  # 允许在 Actions 页面手动触发
 
